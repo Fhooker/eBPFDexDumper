@@ -1,12 +1,12 @@
 module eBPFDexDumper
 
-go 1.24.3
+go 1.25.0
 
 require (
-	github.com/cilium/ebpf v0.16.0
+	github.com/cilium/ebpf v0.22.0
 	github.com/gojue/ebpfmanager v0.4.6
 	github.com/urfave/cli/v2 v2.27.3
-	golang.org/x/sys v0.33.0
+	golang.org/x/sys v0.43.0
 )
 
 require (
@@ -20,13 +20,11 @@ require (
 	github.com/mdlayher/netlink v1.7.2 // indirect
 	github.com/mdlayher/socket v0.5.1 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
-	github.com/stretchr/testify v1.10.0 // indirect
 	github.com/vishvananda/netlink v1.3.1 // indirect
 	github.com/vishvananda/netns v0.0.5 // indirect
 	github.com/xrash/smetrics v0.0.0-20240521201337-686a1a2994c1 // indirect
-	golang.org/x/exp v0.0.0-20230224173230-c95f2b4c22f2 // indirect
-	golang.org/x/net v0.40.0 // indirect
-	golang.org/x/sync v0.14.0 // indirect
+	golang.org/x/net v0.48.0 // indirect
+	golang.org/x/sync v0.20.0 // indirect
 )
 
 // replace github.com/gojue/ebpfmanager v0.4.6 => ./ebpfmanager
